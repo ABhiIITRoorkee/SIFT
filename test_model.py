@@ -102,7 +102,7 @@ def test_model(model_path: str, test_dataset: str, output_file: str) -> None:
     t0 = time.time()
 
     # Load model
-    model = model_Plug_TPL.py.AttenTPL()
+    model = model_Plug_TPL.AttenTPL()
     # safer load for CPU/GPU portability
     state = torch.load(model_path, map_location=args.device)
     model.load_state_dict(state)
@@ -170,7 +170,7 @@ def test_model(model_path: str, test_dataset: str, output_file: str) -> None:
 
 
 if __name__ == "__main__":
-    model_dir = "model_Plug_TPL.py"
+    model_dir = "checkpoints"
     test_dataset = args.test_dataset
 
     pattern = r"testing_(\d+)_(\d+)\.json"
