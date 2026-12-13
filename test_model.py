@@ -6,7 +6,8 @@ import re
 from typing import Dict, List
 
 import torch
-import model_Plug_TPL.py
+import model_Plug_TPL
+
 from utility.parse_args import arg_parse
 
 args = arg_parse()
