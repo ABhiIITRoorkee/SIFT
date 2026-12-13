@@ -14,7 +14,7 @@ from pathlib import Path
 from collections import defaultdict
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parent
 
 
 def read_json_records(file_path):
